@@ -15,7 +15,7 @@ export default function Main() {
     setSelectedQualification("All Qualifications");
     setSelectedStatus("All Statuses");
   };
-  const notices = [
+  const [notices, setNotices] = useState([
     {
       id: 1,
       title: "Tamil Nadu Student Scholarship",
@@ -46,7 +46,33 @@ export default function Main() {
       description: "State level government exam",
       qualification: "Second year higher secondary",
     },
-  ];
+  ]);
+  const addNotice = () => {
+    const newNotice = {
+      id: 4,
+      title: "Banking Recruitment",
+      department: "IBPS",
+      location: "Chennai",
+      deadline: "10 January 2027",
+      isOpen: true,
+      description: "Banking recruitment opportunities",
+      qualification: "undergraduate",
+    };
+    const alreadyExists = notices.some((notice) => notice.id === newNotice.id);
+
+    if (alreadyExists) {
+      return;
+    }
+    setNotices((previousNotices) => [...previousNotices, newNotice]);
+  };
+  const updateNoticeStatus = (id) => {
+    setNotices((previousNotices) =>
+      previousNotices.map((notice) => 
+        notice.id === id
+       ? { ...notice, isOpen: !notice.isOpen } : notice
+      ),
+    );
+  };
   const filteredNotices = notices.filter((notice) => {
     return (
       notice.title.toLowerCase().includes(searchTerm.toLowerCase()) &&
@@ -64,6 +90,7 @@ export default function Main() {
   const noticeCards = filteredNotices.map((notice) => {
     return (
       <NoticeCard
+        id={notice.id}
         key={notice.id}
         title={notice.title}
         department={notice.department}
@@ -72,6 +99,7 @@ export default function Main() {
         isOpen={notice.isOpen}
         description={notice.description}
         qualification={notice.qualification}
+        onUpdateStatus = {updateNoticeStatus}
       />
     );
   });
@@ -133,6 +161,7 @@ export default function Main() {
       </select>
       <button onClick={clearFilters}>Clear Filters</button>
       {filteredNotices.length > 0 ? noticeCards : <p>No notices found.</p>}
+      <button onClick={addNotice}>Add Notice</button>
     </main>
   );
 }
