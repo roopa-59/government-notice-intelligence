@@ -1,4 +1,3 @@
-
 # Government Notice Intelligence
 
 A React-based frontend project designed to help users discover government notifications, understand eligibility requirements, and keep track of important application deadlines.
@@ -7,14 +6,25 @@ A React-based frontend project designed to help users discover government notifi
 
 Government Notice Intelligence aims to make government job notifications easier to explore and understand through a simple, organized interface.
 
+## Features Implemented
+
+- Display government notices using reusable React components.
+- Search notices by title.
+- Filter notices by department, location, qualification, and application status.
+- Dynamically generate unique department, location, and qualification filter options from notice data.
+- Expand and collapse notice descriptions.
+- Add new notices with duplicate prevention.
+- Update application status between open and closed.
+- Clear all active search and filter selections.
+- Display a message when no matching notices are found.
+
 ## Planned Features
 
-- Browse government job notifications.
-- Search and filter notices.
-- View notification details and eligibility requirements.
-- Check eligibility based on user information.
-- Track application deadlines and important dates.
+- Detailed notice pages with eligibility requirements, salary, and vacancy information.
+- Eligibility checker based on user information.
+- Application deadline tracker.
 - Responsive design for desktop, tablet, and mobile.
+- Improved UI, accessibility, and user experience.
 
 ## Technology Stack
 
@@ -27,7 +37,9 @@ Government Notice Intelligence aims to make government job notifications easier 
 
 ## Project Status
 
-Currently in the initial setup and development stage. Features will be implemented progressively as part of the React learning process.
+Currently under active development.
+
+The initial React frontend, notice management, search functionality, and dynamic filtering features have been implemented and tested. Additional features will be developed progressively.
 
 ## Getting Started
 

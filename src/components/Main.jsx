@@ -47,6 +47,15 @@ export default function Main() {
       qualification: "Second year higher secondary",
     },
   ]);
+  const departments = [... new Set(notices.map((notice)=>{
+    return notice.department
+  }))];
+  const locations = [...new Set(notices.map((notice)=>{
+    return notice.location;
+  }))];
+  const qualifications = [...new Set(notices.map((notice)=>{
+    return notice.qualification
+  }))];
   const addNotice = () => {
     const newNotice = {
       id: 4,
@@ -121,22 +130,22 @@ export default function Main() {
         }}
       >
         <option value="All Departments">All Departments</option>
-        <option value="Government of Tamil Nadu">
-          Government of Tamil Nadu
-        </option>
-        <option value="Indian Railways">Indian Railways</option>
-        <option value="Staff Selection Commission">
-          Staff Selection Commission
-        </option>
+        {departments.map((dep)=>{
+          return (
+            <option key={dep} value={dep}>{dep}</option>
+          );
+        })}
       </select>
       <select
         value={selectedLocation}
         onChange={(event) => setSelectedLocation(event.target.value)}
       >
         <option value="All Locations">All Locations</option>
-        <option value="Chennai">Chennai</option>
-        <option value="Gujarat">Gujarat</option>
-        <option value="Madurai">Madurai</option>
+        {locations.map((loc)=>{
+          return (
+            <option key={loc} value={loc}>{loc}</option>
+          );
+        })}
       </select>
       <select
         value={selectedQualification}
@@ -145,9 +154,11 @@ export default function Main() {
         }}
       >
         <option value="All Qualifications">All Qualifications</option>
-        <option value="tenth">Tenth</option>
-        <option value="undergraduate">Undergraduate</option>
-        <option value="Second year higher secondary">Higher Secondary</option>
+        {qualifications.map((qual)=>{
+          return (
+            <option key={qual} value={qual}>{qual}</option>
+          );
+        })}
       </select>
       <select
         value={selectedStatus}
