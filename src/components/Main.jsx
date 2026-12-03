@@ -1,5 +1,6 @@
 import NoticeCard from "./NoticeCard";
-import { useState } from "react";
+import noticeReducer from "../reducers/noticeReducer";
+import { useState, useReducer } from "react";
 export default function Main() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedDepartment, setSelectedDepartment] =
@@ -15,7 +16,7 @@ export default function Main() {
     setSelectedQualification("All Qualifications");
     setSelectedStatus("All Statuses");
   };
-  const [notices, setNotices] = useState([
+  const [notices, dispatch] = useReducer(noticeReducer, [
     {
       id: 1,
       title: "Tamil Nadu Student Scholarship",
@@ -47,15 +48,27 @@ export default function Main() {
       qualification: "Second year higher secondary",
     },
   ]);
-  const departments = [... new Set(notices.map((notice)=>{
-    return notice.department
-  }))];
-  const locations = [...new Set(notices.map((notice)=>{
-    return notice.location;
-  }))];
-  const qualifications = [...new Set(notices.map((notice)=>{
-    return notice.qualification
-  }))];
+  const departments = [
+    ...new Set(
+      notices.map((notice) => {
+        return notice.department;
+      }),
+    ),
+  ];
+  const locations = [
+    ...new Set(
+      notices.map((notice) => {
+        return notice.location;
+      }),
+    ),
+  ];
+  const qualifications = [
+    ...new Set(
+      notices.map((notice) => {
+        return notice.qualification;
+      }),
+    ),
+  ];
   const addNotice = () => {
     const newNotice = {
       id: 4,
@@ -72,15 +85,16 @@ export default function Main() {
     if (alreadyExists) {
       return;
     }
-    setNotices((previousNotices) => [...previousNotices, newNotice]);
+    dispatch({
+      type: "ADD_NOTICE",
+      payload: newNotice,
+    });
   };
   const updateNoticeStatus = (id) => {
-    setNotices((previousNotices) =>
-      previousNotices.map((notice) => 
-        notice.id === id
-       ? { ...notice, isOpen: !notice.isOpen } : notice
-      ),
-    );
+    dispatch({
+      type: "TOGGLE_STATUS",
+      payload: id,
+    });
   };
   const filteredNotices = notices.filter((notice) => {
     return (
@@ -108,7 +122,7 @@ export default function Main() {
         isOpen={notice.isOpen}
         description={notice.description}
         qualification={notice.qualification}
-        onUpdateStatus = {updateNoticeStatus}
+        onUpdateStatus={updateNoticeStatus}
       />
     );
   });
@@ -130,9 +144,11 @@ export default function Main() {
         }}
       >
         <option value="All Departments">All Departments</option>
-        {departments.map((dep)=>{
+        {departments.map((dep) => {
           return (
-            <option key={dep} value={dep}>{dep}</option>
+            <option key={dep} value={dep}>
+              {dep}
+            </option>
           );
         })}
       </select>
@@ -141,9 +157,11 @@ export default function Main() {
         onChange={(event) => setSelectedLocation(event.target.value)}
       >
         <option value="All Locations">All Locations</option>
-        {locations.map((loc)=>{
+        {locations.map((loc) => {
           return (
-            <option key={loc} value={loc}>{loc}</option>
+            <option key={loc} value={loc}>
+              {loc}
+            </option>
           );
         })}
       </select>
@@ -154,9 +172,11 @@ export default function Main() {
         }}
       >
         <option value="All Qualifications">All Qualifications</option>
-        {qualifications.map((qual)=>{
+        {qualifications.map((qual) => {
           return (
-            <option key={qual} value={qual}>{qual}</option>
+            <option key={qual} value={qual}>
+              {qual}
+            </option>
           );
         })}
       </select>

@@ -17,6 +17,7 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Update application status between open and closed.
 - Clear all active search and filter selections.
 - Display a message when no matching notices are found.
+- Manage notice state using React's useReducer for adding notices and updating application status.
 
 ## Planned Features
 
