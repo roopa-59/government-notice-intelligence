@@ -1,7 +1,8 @@
 import NoticeCard from "./NoticeCard";
 import noticeReducer from "../reducers/noticeReducer";
-import { useState, useReducer } from "react";
+import { useState, useReducer, useId } from "react";
 export default function Main() {
+  const searchId = useId();
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedDepartment, setSelectedDepartment] =
     useState("All Departments");
@@ -130,7 +131,8 @@ export default function Main() {
     <main>
       <h2>Latest Government Notices</h2>
       <p>Explore the latest job notifications and opportunities</p>
-      <input
+      <label htmlFor = {searchId}>Search notices by title</label>
+      <input id={searchId}
         placeholder="Search notices by title..."
         value={searchTerm}
         onChange={(event) => {
