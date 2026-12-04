@@ -1,22 +1,23 @@
 import NoticeCard from "./NoticeCard";
 import noticeReducer from "../reducers/noticeReducer";
-import { useState, useReducer, useId } from "react";
+import { useReducer, useId } from "react";
+import useNoticeFilters from "../hooks/useNoticeFilters";
 export default function Main() {
   const searchId = useId();
-  const [searchTerm, setSearchTerm] = useState("");
-  const [selectedDepartment, setSelectedDepartment] =
-    useState("All Departments");
-  const [selectedLocation, setSelectedLocation] = useState("All Locations");
-  const [selectedQualification, setSelectedQualification] =
-    useState("All Qualifications");
-  const [selectedStatus, setSelectedStatus] = useState("All Statuses");
-  const clearFilters = () => {
-    setSearchTerm("");
-    setSelectedDepartment("All Departments");
-    setSelectedLocation("All Locations");
-    setSelectedQualification("All Qualifications");
-    setSelectedStatus("All Statuses");
-  };
+  const {
+  searchTerm,
+  setSearchTerm,
+  selectedDepartment,
+  setSelectedDepartment,
+  selectedLocation,
+  setSelectedLocation,
+  selectedQualification,
+  setSelectedQualification,
+  selectedStatus,
+  setSelectedStatus,
+  clearFilters,
+  getFilteredNotices,
+} = useNoticeFilters();
   const [notices, dispatch] = useReducer(noticeReducer, [
     {
       id: 1,
@@ -97,20 +98,7 @@ export default function Main() {
       payload: id,
     });
   };
-  const filteredNotices = notices.filter((notice) => {
-    return (
-      notice.title.toLowerCase().includes(searchTerm.toLowerCase()) &&
-      (selectedDepartment === "All Departments" ||
-        notice.department === selectedDepartment) &&
-      (selectedLocation === "All Locations" ||
-        notice.location === selectedLocation) &&
-      (selectedQualification === "All Qualifications" ||
-        notice.qualification === selectedQualification) &&
-      (selectedStatus === "All Statuses" ||
-        (selectedStatus === "open" && notice.isOpen === true) ||
-        (selectedStatus === "closed" && notice.isOpen === false))
-    );
-  });
+  const filteredNotices = getFilteredNotices(notices);
   const noticeCards = filteredNotices.map((notice) => {
     return (
       <NoticeCard

@@ -19,6 +19,7 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Display a message when no matching notices are found.
 - Manage notice state using React's useReducer for adding notices and updating application status.
 - Accessible search input with a dynamically generated unique ID using React's useId hook.
+- Reusable custom Hook (`useNoticeFilters`) for managing notice search and filtering logic
 
 ## Planned Features
 
