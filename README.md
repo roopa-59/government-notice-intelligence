@@ -20,6 +20,10 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Manage notice state using React's useReducer for adding notices and updating application status.
 - Accessible search input with a dynamically generated unique ID using React's useId hook.
 - Reusable custom Hook (`useNoticeFilters`) for managing notice search and filtering logic
+- Client-side routing using React Router.
+- Navigation using Link and NavLink.
+- Nested routes for government notice details.
+- Shared layout using layout routes and Outlet.
 
 ## Planned Features
 

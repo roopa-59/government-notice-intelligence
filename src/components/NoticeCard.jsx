@@ -1,4 +1,5 @@
 import {useState} from "react";
+import { Link } from "react-router";
 export default function NoticeCard(props){
     const [showDetails,setShowDetails] = useState(false);
     return(
@@ -12,6 +13,7 @@ export default function NoticeCard(props){
         <p>{props.isOpen? "Application Open" : "Application closed"}</p>
         <button onClick = {()=>{props.onUpdateStatus(props.id)}}>{props.isOpen? "close Application" : "open Application"}</button>
         <p>{props.qualification}</p>
+        <Link to ={`/notices/${props.id}`}>View Notice</Link>
         <button onClick = {()=>{
             setShowDetails(!showDetails)
         }}>{showDetails?"hide details":"view details"}</button>
