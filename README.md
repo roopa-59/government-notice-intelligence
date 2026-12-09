@@ -27,6 +27,11 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Shared notice data across components using React Context.
 - Dynamic notice details retrieved using URL parameters.
 - Handling invalid notice IDs with conditional rendering.
+- URL query parameter synchronization for search and filters
+- Initialize filter values from URL query parameters
+- Shareable filtered URLs
+- Preserve filters on page refresh
+- Browser back and forward navigation support
 
 ## Planned Features
 
