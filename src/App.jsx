@@ -3,10 +3,11 @@ import Main from "./components/Main";
 import {Routes,Route} from "react-router";
 import Notices from "./components/Notices";
 import Layout from "./components/Layout";
+import {NoticeProvider} from "./context/NoticeContext";
 
 function App() {
   return (
-    <div>
+    <NoticeProvider>
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Main />} />
@@ -15,7 +16,7 @@ function App() {
           </Route>
         </Route>
       </Routes>
-    </div>
+    </NoticeProvider>
   )
 }
 

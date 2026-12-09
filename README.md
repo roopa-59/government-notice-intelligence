@@ -24,6 +24,9 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Navigation using Link and NavLink.
 - Nested routes for government notice details.
 - Shared layout using layout routes and Outlet.
+- Shared notice data across components using React Context.
+- Dynamic notice details retrieved using URL parameters.
+- Handling invalid notice IDs with conditional rendering.
 
 ## Planned Features
 
