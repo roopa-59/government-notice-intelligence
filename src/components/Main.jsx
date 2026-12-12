@@ -42,7 +42,7 @@ export default function Main() {
   ];
   const addNotice = () => {
     const newNotice = {
-      id: 4,
+      id: 101,
       title: "Banking Recruitment",
       department: "IBPS",
       location: "Chennai",

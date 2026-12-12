@@ -32,6 +32,13 @@ Government Notice Intelligence aims to make government job notifications easier 
 - Shareable filtered URLs
 - Preserve filters on page refresh
 - Browser back and forward navigation support
+### Data Fetching
+- Fetches 100 sample government notices from a local JSON file using the Fetch API.
+- Uses async/await to handle asynchronous requests and JSON responses.
+- Implements loading, error, and empty states.
+- Uses AbortController to cancel pending requests during component cleanup.
+- Integrates fetched data with useReducer through a custom SET_NOTICES action.
+- Preserves existing notice management functionality, including adding notices and toggling application status.
 
 ## Planned Features
 

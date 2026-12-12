@@ -10,6 +10,8 @@ export default function noticeReducer(state,action){
                 : notice
                 );
             })
+        case "SET_NOTICES":
+            return action.payload;
         default:
             return state;
     }

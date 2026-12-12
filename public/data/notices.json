@@ -1,0 +1,1003 @@
+
+[
+  {
+    "id": 1,
+    "title": "Tamil Nadu Student Scholarship",
+    "department": "Government of Tamil Nadu",
+    "location": "Chennai",
+    "deadline": "15 December 2026",
+    "isOpen": true,
+    "description": "Scholarship opportunities for eligible students.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 2,
+    "title": "Railway Recruitment",
+    "department": "Indian Railways",
+    "location": "Gujarat",
+    "deadline": "25 December 2026",
+    "isOpen": false,
+    "description": "Railway job opportunities.",
+    "qualification": "tenth"
+  },
+  {
+    "id": 3,
+    "title": "SSC Combined Graduate Level",
+    "department": "Staff Selection Commission",
+    "location": "Madurai",
+    "deadline": "30 December 2026",
+    "isOpen": true,
+    "description": "State level government exam.",
+    "qualification": "Second year higher secondary"
+  },
+  {
+    "id": 4,
+    "title": "Junior Assistant Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Coimbatore",
+    "deadline": "5 January 2027",
+    "isOpen": true,
+    "description": "Sample recruitment for junior administrative assistant positions.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 5,
+    "title": "Postal Assistant Recruitment",
+    "department": "India Post",
+    "location": "Chennai",
+    "deadline": "10 January 2027",
+    "isOpen": true,
+    "description": "Sample recruitment for postal department administrative roles.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 6,
+    "title": "Banking Clerk Recruitment",
+    "department": "Institute of Banking Personnel Selection",
+    "location": "Bengaluru",
+    "deadline": "12 January 2027",
+    "isOpen": true,
+    "description": "Sample banking clerk recruitment notification.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 7,
+    "title": "Police Constable Recruitment",
+    "department": "Tamil Nadu Police",
+    "location": "Madurai",
+    "deadline": "15 January 2027",
+    "isOpen": true,
+    "description": "Sample police constable recruitment opportunity.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 8,
+    "title": "Forest Guard Recruitment",
+    "department": "Tamil Nadu Forest Department",
+    "location": "Coimbatore",
+    "deadline": "18 January 2027",
+    "isOpen": false,
+    "description": "Sample recruitment for forest protection and conservation roles.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 9,
+    "title": "Village Administrative Officer Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Tiruchirappalli",
+    "deadline": "20 January 2027",
+    "isOpen": true,
+    "description": "Sample village administrative officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 10,
+    "title": "Junior Engineer Recruitment",
+    "department": "Staff Selection Commission",
+    "location": "New Delhi",
+    "deadline": "22 January 2027",
+    "isOpen": true,
+    "description": "Sample junior engineering recruitment opportunity.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 11,
+    "title": "Graduate Trainee Recruitment",
+    "department": "Bharat Heavy Electricals Limited",
+    "location": "Hyderabad",
+    "deadline": "25 January 2027",
+    "isOpen": true,
+    "description": "Sample graduate trainee opportunity in engineering and administration.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 12,
+    "title": "Teaching Assistant Recruitment",
+    "department": "Government of Kerala",
+    "location": "Thiruvananthapuram",
+    "deadline": "28 January 2027",
+    "isOpen": false,
+    "description": "Sample teaching assistant recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 13,
+    "title": "Data Entry Operator Recruitment",
+    "department": "Government of Karnataka",
+    "location": "Bengaluru",
+    "deadline": "30 January 2027",
+    "isOpen": true,
+    "description": "Sample data entry operator recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 14,
+    "title": "Agriculture Officer Recruitment",
+    "department": "Tamil Nadu Agriculture Department",
+    "location": "Thanjavur",
+    "deadline": "2 February 2027",
+    "isOpen": true,
+    "description": "Sample recruitment for agriculture department positions.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 15,
+    "title": "Railway Technician Recruitment",
+    "department": "Indian Railways",
+    "location": "Mumbai",
+    "deadline": "5 February 2027",
+    "isOpen": false,
+    "description": "Sample railway technician recruitment opportunity.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 16,
+    "title": "Public Health Assistant Recruitment",
+    "department": "Government of Kerala",
+    "location": "Kochi",
+    "deadline": "8 February 2027",
+    "isOpen": true,
+    "description": "Sample public health assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 17,
+    "title": "Income Tax Inspector Recruitment",
+    "department": "Income Tax Department",
+    "location": "Chennai",
+    "deadline": "10 February 2027",
+    "isOpen": true,
+    "description": "Sample income tax department recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 18,
+    "title": "Defence Apprentice Recruitment",
+    "department": "Ministry of Defence",
+    "location": "Pune",
+    "deadline": "12 February 2027",
+    "isOpen": false,
+    "description": "Sample apprenticeship opportunity in defence establishments.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 19,
+    "title": "Postgraduate Research Fellowship",
+    "department": "University Grants Commission",
+    "location": "New Delhi",
+    "deadline": "15 February 2027",
+    "isOpen": true,
+    "description": "Sample fellowship opportunity for postgraduate students.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 20,
+    "title": "Nursing Officer Recruitment",
+    "department": "All India Institute of Medical Sciences",
+    "location": "New Delhi",
+    "deadline": "18 February 2027",
+    "isOpen": true,
+    "description": "Sample nursing officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 21,
+    "title": "Revenue Assistant Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Salem",
+    "deadline": "20 February 2027",
+    "isOpen": true,
+    "description": "Sample revenue department assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 22,
+    "title": "Laboratory Technician Recruitment",
+    "department": "Government of Karnataka",
+    "location": "Mysuru",
+    "deadline": "22 February 2027",
+    "isOpen": false,
+    "description": "Sample laboratory technician recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 23,
+    "title": "Junior Accountant Recruitment",
+    "department": "Government of Andhra Pradesh",
+    "location": "Vijayawada",
+    "deadline": "25 February 2027",
+    "isOpen": true,
+    "description": "Sample junior accountant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 24,
+    "title": "Forest Research Assistant Recruitment",
+    "department": "Ministry of Environment",
+    "location": "Dehradun",
+    "deadline": "28 February 2027",
+    "isOpen": true,
+    "description": "Sample research assistant opportunity in environmental studies.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 25,
+    "title": "Postal Sorting Assistant Recruitment",
+    "department": "India Post",
+    "location": "Hyderabad",
+    "deadline": "2 March 2027",
+    "isOpen": false,
+    "description": "Sample postal sorting assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 26,
+    "title": "Civil Engineer Recruitment",
+    "department": "Central Public Works Department",
+    "location": "New Delhi",
+    "deadline": "5 March 2027",
+    "isOpen": true,
+    "description": "Sample civil engineering recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 27,
+    "title": "Government School Teacher Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Tirunelveli",
+    "deadline": "8 March 2027",
+    "isOpen": true,
+    "description": "Sample government school teacher recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 28,
+    "title": "Junior Clerk Recruitment",
+    "department": "Government of Maharashtra",
+    "location": "Mumbai",
+    "deadline": "10 March 2027",
+    "isOpen": false,
+    "description": "Sample junior clerk recruitment opportunity.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 29,
+    "title": "Technical Assistant Recruitment",
+    "department": "Indian Space Research Organisation",
+    "location": "Bengaluru",
+    "deadline": "12 March 2027",
+    "isOpen": true,
+    "description": "Sample technical assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 30,
+    "title": "Scientific Officer Recruitment",
+    "department": "Department of Science and Technology",
+    "location": "New Delhi",
+    "deadline": "15 March 2027",
+    "isOpen": true,
+    "description": "Sample scientific officer recruitment opportunity.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 31,
+    "title": "Junior Technician Recruitment",
+    "department": "Tamil Nadu Electricity Board",
+    "location": "Chennai",
+    "deadline": "18 March 2027",
+    "isOpen": false,
+    "description": "Sample junior technician recruitment.",
+    "qualification": "iti"
+  },
+  {
+    "id": 32,
+    "title": "Social Welfare Officer Recruitment",
+    "department": "Government of Telangana",
+    "location": "Hyderabad",
+    "deadline": "20 March 2027",
+    "isOpen": true,
+    "description": "Sample social welfare officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 33,
+    "title": "Legal Assistant Recruitment",
+    "department": "Ministry of Law and Justice",
+    "location": "New Delhi",
+    "deadline": "22 March 2027",
+    "isOpen": true,
+    "description": "Sample legal assistant recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 34,
+    "title": "Hospital Attendant Recruitment",
+    "department": "Government of Kerala",
+    "location": "Kozhikode",
+    "deadline": "25 March 2027",
+    "isOpen": false,
+    "description": "Sample hospital attendant recruitment.",
+    "qualification": "tenth"
+  },
+  {
+    "id": 35,
+    "title": "Graduate Apprentice Recruitment",
+    "department": "Bharat Sanchar Nigam Limited",
+    "location": "Chennai",
+    "deadline": "28 March 2027",
+    "isOpen": true,
+    "description": "Sample graduate apprenticeship opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 36,
+    "title": "Statistical Investigator Recruitment",
+    "department": "Staff Selection Commission",
+    "location": "New Delhi",
+    "deadline": "30 March 2027",
+    "isOpen": true,
+    "description": "Sample statistical investigator recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 37,
+    "title": "Junior Surveyor Recruitment",
+    "department": "Government of Rajasthan",
+    "location": "Jaipur",
+    "deadline": "2 April 2027",
+    "isOpen": false,
+    "description": "Sample junior surveyor recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 38,
+    "title": "Library Assistant Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Erode",
+    "deadline": "5 April 2027",
+    "isOpen": true,
+    "description": "Sample library assistant recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 39,
+    "title": "Agricultural Research Assistant",
+    "department": "Indian Council of Agricultural Research",
+    "location": "New Delhi",
+    "deadline": "8 April 2027",
+    "isOpen": true,
+    "description": "Sample agricultural research assistant opportunity.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 40,
+    "title": "Fire and Rescue Officer Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Coimbatore",
+    "deadline": "10 April 2027",
+    "isOpen": false,
+    "description": "Sample fire and rescue service recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 41,
+    "title": "Accounts Assistant Recruitment",
+    "department": "Government of Punjab",
+    "location": "Chandigarh",
+    "deadline": "12 April 2027",
+    "isOpen": true,
+    "description": "Sample accounts assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 42,
+    "title": "Computer Operator Recruitment",
+    "department": "Government of Madhya Pradesh",
+    "location": "Bhopal",
+    "deadline": "15 April 2027",
+    "isOpen": true,
+    "description": "Sample computer operator recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 43,
+    "title": "Junior Research Fellow",
+    "department": "Council of Scientific and Industrial Research",
+    "location": "Hyderabad",
+    "deadline": "18 April 2027",
+    "isOpen": false,
+    "description": "Sample junior research fellowship opportunity.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 44,
+    "title": "Electrical Engineer Recruitment",
+    "department": "Tamil Nadu Electricity Board",
+    "location": "Tiruchirappalli",
+    "deadline": "20 April 2027",
+    "isOpen": true,
+    "description": "Sample electrical engineering recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 45,
+    "title": "Public Relations Assistant",
+    "department": "Government of Odisha",
+    "location": "Bhubaneswar",
+    "deadline": "22 April 2027",
+    "isOpen": true,
+    "description": "Sample public relations assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 46,
+    "title": "Railway Apprentice Recruitment",
+    "department": "Indian Railways",
+    "location": "Chennai",
+    "deadline": "25 April 2027",
+    "isOpen": false,
+    "description": "Sample railway apprenticeship opportunity.",
+    "qualification": "iti"
+  },
+  {
+    "id": 47,
+    "title": "Junior Medical Officer Recruitment",
+    "department": "Government of Karnataka",
+    "location": "Bengaluru",
+    "deadline": "28 April 2027",
+    "isOpen": true,
+    "description": "Sample junior medical officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 48,
+    "title": "Food Safety Officer Recruitment",
+    "department": "Food Safety and Standards Authority of India",
+    "location": "New Delhi",
+    "deadline": "30 April 2027",
+    "isOpen": true,
+    "description": "Sample food safety officer recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 49,
+    "title": "Water Resources Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Thanjavur",
+    "deadline": "3 May 2027",
+    "isOpen": false,
+    "description": "Sample water resources department assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 50,
+    "title": "Defence Research Assistant",
+    "department": "Defence Research and Development Organisation",
+    "location": "Bengaluru",
+    "deadline": "5 May 2027",
+    "isOpen": true,
+    "description": "Sample defence research assistant opportunity.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 51,
+    "title": "Municipal Office Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Madurai",
+    "deadline": "8 May 2027",
+    "isOpen": true,
+    "description": "Sample municipal office assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 52,
+    "title": "Junior Statistical Assistant",
+    "department": "Government of Gujarat",
+    "location": "Ahmedabad",
+    "deadline": "10 May 2027",
+    "isOpen": false,
+    "description": "Sample statistical assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 53,
+    "title": "Technical Officer Recruitment",
+    "department": "Indian Space Research Organisation",
+    "location": "Hyderabad",
+    "deadline": "12 May 2027",
+    "isOpen": true,
+    "description": "Sample technical officer recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 54,
+    "title": "Anganwadi Worker Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Salem",
+    "deadline": "15 May 2027",
+    "isOpen": true,
+    "description": "Sample community childcare worker recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 55,
+    "title": "Junior Draftsman Recruitment",
+    "department": "Central Public Works Department",
+    "location": "New Delhi",
+    "deadline": "18 May 2027",
+    "isOpen": false,
+    "description": "Sample junior draftsman recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 56,
+    "title": "Assistant Professor Recruitment",
+    "department": "Government of Kerala",
+    "location": "Kochi",
+    "deadline": "20 May 2027",
+    "isOpen": true,
+    "description": "Sample assistant professor recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 57,
+    "title": "Junior Data Analyst Recruitment",
+    "department": "Government of Telangana",
+    "location": "Hyderabad",
+    "deadline": "22 May 2027",
+    "isOpen": true,
+    "description": "Sample junior data analyst recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 58,
+    "title": "Railway Group D Recruitment",
+    "department": "Indian Railways",
+    "location": "Kolkata",
+    "deadline": "25 May 2027",
+    "isOpen": false,
+    "description": "Sample railway Group D recruitment opportunity.",
+    "qualification": "tenth"
+  },
+  {
+    "id": 59,
+    "title": "Environmental Officer Recruitment",
+    "department": "Ministry of Environment",
+    "location": "Dehradun",
+    "deadline": "28 May 2027",
+    "isOpen": true,
+    "description": "Sample environmental officer recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 60,
+    "title": "Junior Office Clerk Recruitment",
+    "department": "Government of Andhra Pradesh",
+    "location": "Visakhapatnam",
+    "deadline": "30 May 2027",
+    "isOpen": true,
+    "description": "Sample junior office clerk recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 61,
+    "title": "Medical Laboratory Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Chennai",
+    "deadline": "2 June 2027",
+    "isOpen": false,
+    "description": "Sample medical laboratory assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 62,
+    "title": "Junior Accountant Recruitment",
+    "department": "Government of Rajasthan",
+    "location": "Jaipur",
+    "deadline": "5 June 2027",
+    "isOpen": true,
+    "description": "Sample junior accountant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 63,
+    "title": "Postal Inspector Recruitment",
+    "department": "India Post",
+    "location": "Mumbai",
+    "deadline": "8 June 2027",
+    "isOpen": true,
+    "description": "Sample postal inspector recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 64,
+    "title": "Research Associate Recruitment",
+    "department": "Indian Council of Medical Research",
+    "location": "New Delhi",
+    "deadline": "10 June 2027",
+    "isOpen": false,
+    "description": "Sample medical research associate opportunity.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 65,
+    "title": "Junior Electrical Technician",
+    "department": "Government of Maharashtra",
+    "location": "Pune",
+    "deadline": "12 June 2027",
+    "isOpen": true,
+    "description": "Sample junior electrical technician recruitment.",
+    "qualification": "iti"
+  },
+  {
+    "id": 66,
+    "title": "Public Library Officer",
+    "department": "Government of Karnataka",
+    "location": "Mysuru",
+    "deadline": "15 June 2027",
+    "isOpen": true,
+    "description": "Sample public library officer recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 67,
+    "title": "Junior Programmer Recruitment",
+    "department": "Government of Telangana",
+    "location": "Hyderabad",
+    "deadline": "18 June 2027",
+    "isOpen": false,
+    "description": "Sample junior programmer recruitment opportunity.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 68,
+    "title": "Agriculture Field Assistant",
+    "department": "Government of Andhra Pradesh",
+    "location": "Vijayawada",
+    "deadline": "20 June 2027",
+    "isOpen": true,
+    "description": "Sample agriculture field assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 69,
+    "title": "Assistant Section Officer",
+    "department": "Ministry of Home Affairs",
+    "location": "New Delhi",
+    "deadline": "22 June 2027",
+    "isOpen": true,
+    "description": "Sample assistant section officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 70,
+    "title": "Junior Pharmacist Recruitment",
+    "department": "Government of Kerala",
+    "location": "Thiruvananthapuram",
+    "deadline": "25 June 2027",
+    "isOpen": false,
+    "description": "Sample junior pharmacist recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 71,
+    "title": "Transport Department Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Coimbatore",
+    "deadline": "28 June 2027",
+    "isOpen": true,
+    "description": "Sample transport department assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 72,
+    "title": "Junior Civil Engineer Recruitment",
+    "department": "Government of Odisha",
+    "location": "Bhubaneswar",
+    "deadline": "30 June 2027",
+    "isOpen": true,
+    "description": "Sample junior civil engineer recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 73,
+    "title": "Defence Clerk Recruitment",
+    "department": "Ministry of Defence",
+    "location": "Pune",
+    "deadline": "2 July 2027",
+    "isOpen": false,
+    "description": "Sample defence administrative clerk recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 74,
+    "title": "Junior Accounts Officer",
+    "department": "Bharat Sanchar Nigam Limited",
+    "location": "Chennai",
+    "deadline": "5 July 2027",
+    "isOpen": true,
+    "description": "Sample junior accounts officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 75,
+    "title": "School Laboratory Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Tirunelveli",
+    "deadline": "8 July 2027",
+    "isOpen": true,
+    "description": "Sample school laboratory assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 76,
+    "title": "Junior Engineer Recruitment",
+    "department": "Government of Uttar Pradesh",
+    "location": "Lucknow",
+    "deadline": "10 July 2027",
+    "isOpen": false,
+    "description": "Sample junior engineer recruitment opportunity.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 77,
+    "title": "Forest Research Officer",
+    "department": "Government of Madhya Pradesh",
+    "location": "Bhopal",
+    "deadline": "12 July 2027",
+    "isOpen": true,
+    "description": "Sample forest research officer recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 78,
+    "title": "Junior Medical Assistant",
+    "department": "Government of Rajasthan",
+    "location": "Jaipur",
+    "deadline": "15 July 2027",
+    "isOpen": true,
+    "description": "Sample junior medical assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 79,
+    "title": "Revenue Inspector Recruitment",
+    "department": "Government of Odisha",
+    "location": "Cuttack",
+    "deadline": "18 July 2027",
+    "isOpen": false,
+    "description": "Sample revenue inspector recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 80,
+    "title": "Junior Scientific Assistant",
+    "department": "Defence Research and Development Organisation",
+    "location": "Hyderabad",
+    "deadline": "20 July 2027",
+    "isOpen": true,
+    "description": "Sample junior scientific assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 81,
+    "title": "Government Hostel Warden",
+    "department": "Government of Tamil Nadu",
+    "location": "Salem",
+    "deadline": "22 July 2027",
+    "isOpen": true,
+    "description": "Sample government hostel warden recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 82,
+    "title": "Junior Statistical Officer",
+    "department": "Staff Selection Commission",
+    "location": "New Delhi",
+    "deadline": "25 July 2027",
+    "isOpen": false,
+    "description": "Sample junior statistical officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 83,
+    "title": "Water Supply Technician",
+    "department": "Government of Karnataka",
+    "location": "Bengaluru",
+    "deadline": "28 July 2027",
+    "isOpen": true,
+    "description": "Sample water supply technician recruitment.",
+    "qualification": "iti"
+  },
+  {
+    "id": 84,
+    "title": "Junior Education Officer",
+    "department": "Government of Kerala",
+    "location": "Kochi",
+    "deadline": "30 July 2027",
+    "isOpen": true,
+    "description": "Sample junior education officer recruitment.",
+    "qualification": "postgraduate"
+  },
+  {
+    "id": 85,
+    "title": "Railway Accounts Assistant",
+    "department": "Indian Railways",
+    "location": "Chennai",
+    "deadline": "2 August 2027",
+    "isOpen": false,
+    "description": "Sample railway accounts assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 86,
+    "title": "Junior Legal Officer",
+    "department": "Government of Rajasthan",
+    "location": "Jaipur",
+    "deadline": "5 August 2027",
+    "isOpen": true,
+    "description": "Sample junior legal officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 87,
+    "title": "Health Inspector Recruitment",
+    "department": "Government of Tamil Nadu",
+    "location": "Erode",
+    "deadline": "8 August 2027",
+    "isOpen": true,
+    "description": "Sample health inspector recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 88,
+    "title": "Junior Network Assistant",
+    "department": "Bharat Sanchar Nigam Limited",
+    "location": "Hyderabad",
+    "deadline": "10 August 2027",
+    "isOpen": false,
+    "description": "Sample junior network assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 89,
+    "title": "Agriculture Development Officer",
+    "department": "Government of Maharashtra",
+    "location": "Mumbai",
+    "deadline": "12 August 2027",
+    "isOpen": true,
+    "description": "Sample agriculture development officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 90,
+    "title": "Junior Research Technician",
+    "department": "Indian Council of Medical Research",
+    "location": "Chennai",
+    "deadline": "15 August 2027",
+    "isOpen": true,
+    "description": "Sample junior research technician recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 91,
+    "title": "Municipal Health Worker",
+    "department": "Government of Gujarat",
+    "location": "Ahmedabad",
+    "deadline": "18 August 2027",
+    "isOpen": false,
+    "description": "Sample municipal health worker recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 92,
+    "title": "Junior Accounts Clerk",
+    "department": "Government of Punjab",
+    "location": "Chandigarh",
+    "deadline": "20 August 2027",
+    "isOpen": true,
+    "description": "Sample junior accounts clerk recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 93,
+    "title": "Technical Apprentice Recruitment",
+    "department": "Indian Space Research Organisation",
+    "location": "Bengaluru",
+    "deadline": "22 August 2027",
+    "isOpen": true,
+    "description": "Sample technical apprenticeship opportunity.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 94,
+    "title": "Junior Social Welfare Officer",
+    "department": "Government of Andhra Pradesh",
+    "location": "Vijayawada",
+    "deadline": "25 August 2027",
+    "isOpen": false,
+    "description": "Sample junior social welfare officer recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 95,
+    "title": "Government College Assistant",
+    "department": "Government of Tamil Nadu",
+    "location": "Tiruchirappalli",
+    "deadline": "28 August 2027",
+    "isOpen": true,
+    "description": "Sample government college assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 96,
+    "title": "Junior Survey Assistant",
+    "department": "Government of Kerala",
+    "location": "Kozhikode",
+    "deadline": "30 August 2027",
+    "isOpen": true,
+    "description": "Sample junior survey assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 97,
+    "title": "Postal Delivery Assistant",
+    "department": "India Post",
+    "location": "Coimbatore",
+    "deadline": "2 September 2027",
+    "isOpen": false,
+    "description": "Sample postal delivery assistant recruitment.",
+    "qualification": "twelfth"
+  },
+  {
+    "id": 98,
+    "title": "Junior Environmental Assistant",
+    "department": "Ministry of Environment",
+    "location": "New Delhi",
+    "deadline": "5 September 2027",
+    "isOpen": true,
+    "description": "Sample junior environmental assistant recruitment.",
+    "qualification": "undergraduate"
+  },
+  {
+    "id": 99,
+    "title": "Government IT Support Assistant",
+    "department": "Government of Karnataka",
+    "location": "Mysuru",
+    "deadline": "8 September 2027",
+    "isOpen": true,
+    "description": "Sample government IT support assistant recruitment.",
+    "qualification": "diploma"
+  },
+  {
+    "id": 100,
+    "title": "Junior Administrative Officer",
+    "department": "Government of Tamil Nadu",
+    "location": "Chennai",
+    "deadline": "10 September 2027",
+    "isOpen": false,
+    "description": "Sample junior administrative officer recruitment.",
+    "qualification": "postgraduate"
+  }
+]

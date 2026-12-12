@@ -1,43 +1,52 @@
-import { useReducer } from "react";
+import { useReducer,useEffect, useState } from "react";
 import noticeReducer from "../reducers/noticeReducer";
 import { NoticeContext } from "./NoticeContextObject";
 
 
 
 export function NoticeProvider({children}) {
-    const [notices, dispatch] = useReducer(noticeReducer, [
-    {
-      id: 1,
-      title: "Tamil Nadu Student Scholarship",
-      department: "Government of Tamil Nadu",
-      location: "Chennai",
-      deadline: "15 december 2026",
-      isOpen: true,
-      description: "Scholarship opportunities for eligible students",
-      qualification: "undergraduate",
-    },
-    {
-      id: 2,
-      title: "Railway Recruitment",
-      department: "Indian Railways",
-      location: "Gujarat",
-      deadline: "25 december 2026",
-      isOpen: false,
-      description: "Railway job opportunities",
-      qualification: "tenth",
-    },
-    {
-      id: 3,
-      title: "SSC Combined Graduate Level",
-      department: "Staff Selection Commission",
-      location: "Madurai",
-      deadline: "30 december 2026",
-      isOpen: true,
-      description: "State level government exam",
-      qualification: "Second year higher secondary",
-    },
-  ]);
-  return (
-    <NoticeContext.Provider value={{notices,dispatch}}>{children}</NoticeContext.Provider>
-  )
+    const [notices, dispatch] = useReducer(noticeReducer,[]);
+    const [loading,setLoading] = useState(true);
+    const [error,setError] = useState(null);
+    useEffect(()=>{
+      const controller = new AbortController();
+      async function getNotices(){
+        try{
+          const response = await fetch("/data/notices.json",{
+            signal: controller.signal
+          });
+        if(!response.ok){
+          throw new Error("failed to fetch notices");
+        }
+        const data = await response.json();
+        dispatch({
+          type: "SET_NOTICES",payload: data});
+        } catch(error){
+          if(error.name !== "AbortError"){
+            setError(error.message);
+          }
+        } finally{
+          if(!controller.signal.aborted){
+            setLoading(false);
+          }
+          
+        }
+      }
+      getNotices();
+      return()=>{
+        controller.abort();
+      };
+    },[]);
+    if(loading){
+      return <p>Loading Notices...</p>
+    }
+    if(error){
+      return <p>Error found : {error}</p>
+    }
+    if(notices.length === 0){
+      return <p>No notices available</p>
+    }
+    return (
+      <NoticeContext.Provider value={{notices,dispatch}}>{children}</NoticeContext.Provider>
+    )
 }
